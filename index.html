@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guion Final - Presentación Visual</title>
+  <meta name="description" content="Presentación web en formato de diapositivas para narrar la historia de Noelia. Imágenes IA sobrias y realistas acompañan el guion motivacional." />
+  <meta property="og:title" content="Guion Final - Presentación Visual" />
+  <meta property="og:description" content="Historia de impacto para redes sociales con imágenes IA sobrias, presentadas en diapositivas profesionales." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles-clip.css" />
+  <style>
+    /* Basic reset for consistent rendering */
+    :root{ --bg: #0f1115; --fg: #e8e5e0; --card: #1a1f2a; --text: #e8e5e0; --accent: #5bd2ff; }
+  </style>
+</head>
+<body>
+  <header class="site-header" aria-label="Encabezado">
+    <div class="brand">
+      <span class="logo" aria-label="logo">Noelia</span>
+    </div>
+    <nav class="nav" aria-label="Navegación principal" >
+      <span class="nav-text">Presentación Visual</span>
+      <button id="layoutToggle" class="ctrl" aria-label="Cambiar formato a 9:16">Formato 9:16</button>
+      <button id="layoutClipToggle" class="ctrl" aria-label="Cambiar formato 9:16 Clip">Formato 9:16 Clip</button>
+    </nav>
+  </header>
+  <!-- Intro iluminado para pare o formato de apresentação -->
+  <section class="hero" aria-label="Introducción iluminada">
+    <div class="container">
+      <h1>Guion Final</h1>
+      <p class="subtitle">Presentación visual iluminada, profesional y de alto impacto</p>
+    </div>
+  </section>
+  <div class="progress-container" aria-label="Progreso" role="progressbar" aria-valuenow="1" aria-valuemax="10" aria-valuemin="1">
+    <div id="progressFill" class="progress-fill" style="width:0%;"></div>
+  </div>
+
+  <main class="wrapper" role="main">
+    <div class="viewport" id="viewport" aria-label="Deslizadores de la historia">
+      <!-- Slide 1 -->
+      <section class="slide" id="slide1" aria-labelledby="slide1-title" data-audio="assets/audio/slide1.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide1.jpg" alt="Infancia de Noelia" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide1.mp3">
+          <h2 id="slide1-title">Infancia</h2>
+          <p>Hola, soy Noelia. Nací con una discapacidad, y desde pequeña entendí que mi camino sería diferente.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 1">
+            <span class="audio-label" id="audioLabel-1">Audio: Off</span>
+            <button class="audio-toggle" data-slide="1" data-state="off" aria-label="Activar audio diapositiva 1">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 2 -->
+      <section class="slide" id="slide2" aria-labelledby="slide2-title" data-audio="assets/audio/slide2.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide2.jpg" alt="Infancia, terapias y procesos" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide2.mp3">
+          <h2 id="slide2-title">Mi infancia fue difícil</h2>
+          <p>Mi infancia no fue fácil. Hubo terapias, esfuerzos constantes y momentos en los que avanzar costaba más de lo normal.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 2">
+            <span class="audio-label" id="audioLabel-2">Audio: Off</span>
+            <button class="audio-toggle" data-slide="2" data-state="off" aria-label="Activar audio diapositiva 2">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3 -->
+      <section class="slide" id="slide3" aria-labelledby="slide3-title" data-audio="assets/audio/slide3.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide3.jpg" alt="Escuela y adolescencia" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide3.mp3">
+          <h2 id="slide3-title">Aprendizaje paso a paso</h2>
+          <p>Aun así, aprendí algo importante: paso a paso, también se llega.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 3">
+            <span class="audio-label" id="audioLabel-3">Audio: Off</span>
+            <button class="audio-toggle" data-slide="3" data-state="off" aria-label="Activar audio diapositiva 3">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4 -->
+      <section class="slide" id="slide4" aria-labelledby="slide4-title" data-audio="assets/audio/slide4.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide4.jpg" alt="Transición lenta" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide4.mp3">
+          <h2 id="slide4-title">Transición y retos</h2>
+          <p>Hubo pérdidas, silencios y etapas difíciles que marcaron mi vida. Momentos que me hicieron caer… y volver a levantarme.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 4">
+            <span class="audio-label" id="audioLabel-4">Audio: Off</span>
+            <button class="audio-toggle" data-slide="4" data-state="off" aria-label="Activar audio diapositiva 4">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5 -->
+      <section class="slide" id="slide5" aria-labelledby="slide5-title" data-audio="assets/audio/slide5.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide5.jpg" alt="Apoyo y cercanía" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide5.mp3">
+          <h2 id="slide5-title">Apoyo y compañía</h2>
+          <p>Pero nunca caminé sola. Siempre hubo amor, apoyo y personas que creyeron en mí, incluso cuando yo dudaba.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 5">
+            <span class="audio-label" id="audioLabel-5">Audio: Off</span>
+            <button class="audio-toggle" data-slide="5" data-state="off" aria-label="Activar audio diapositiva 5">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6 -->
+      <section class="slide" id="slide6" aria-labelledby="slide6-title" data-audio="assets/audio/slide6.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide6.jpg" alt="Cambio de música, esperanza" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide6.mp3">
+          <h2 id="slide6-title">Crecimiento y propósito</h2>
+          <p>Cambio de música: entendí que no quería quedarme quieta. Quería crecer, aprender y darme nuevas oportunidades.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 6">
+            <span class="audio-label" id="audioLabel-6">Audio: Off</span>
+            <button class="audio-toggle" data-slide="6" data-state="off" aria-label="Activar audio diapositiva 6">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 7 -->
+      <section class="slide" id="slide7" aria-labelledby="slide7-title" data-audio="assets/audio/slide7.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide7.jpg" alt="Estudios y prácticas" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide7.mp3">
+          <h2 id="slide7-title">Vuelta a estudiar</h2>
+          <p>Decidí volver a estudiar. Apostar por mí. Prepararme para poder aportar también a otros.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 7">
+            <span class="audio-label" id="audioLabel-7">Audio: Off</span>
+            <button class="audio-toggle" data-slide="7" data-state="off" aria-label="Activar audio diapositiva 7">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 8 -->
+      <section class="slide" id="slide8" aria-labelledby="slide8-title" data-audio="assets/audio/slide8.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide8.jpg" alt="Presente seguro" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide8.mp3">
+          <h2 id="slide8-title">Presente</h2>
+          <p>Hoy sigo avanzando a mi ritmo. Con desafíos, sí… pero también con propósito.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 8">
+            <span class="audio-label" id="audioLabel-8">Audio: Off</span>
+            <button class="audio-toggle" data-slide="8" data-state="off" aria-label="Activar audio diapositiva 8">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 9 -->
+      <section class="slide" id="slide9" aria-labelledby="slide9-title" data-audio="assets/audio/slide9.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide9.jpg" alt="Mirada serena" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide9.mp3">
+          <h2 id="slide9-title">La historia continúa</h2>
+          <p>Quiero compartir mi historia para recordarte algo…</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 9">
+            <span class="audio-label" id="audioLabel-9">Audio: Off</span>
+            <button class="audio-toggle" data-slide="9" data-state="off" aria-label="Activar audio diapositiva 9">Activar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 10 / Final -->
+      <section class="slide" id="slide10" aria-labelledby="slide10-title" data-audio="assets/audio/slide10.mp3">
+        <div class="image-wrap">
+          <img src="assets/slide10.jpg" alt="Logo y frase final" />
+        </div>
+        <div class="text-wrap" data-audio="assets/audio/slide10.mp3">
+          <h2 id="slide10-title">Cierre</h2>
+          <p>Lo único imposible de hacer es lo que no se intenta.</p>
+          <div class="audio-control" aria-label="Control de audio diapositiva 10">
+            <span class="audio-label" id="audioLabel-10">Audio: Off</span>
+            <button class="audio-toggle" data-slide="10" data-state="off" aria-label="Activar audio diapositiva 10">Activar</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="controls" aria-label="Controles de navegación">
+      <button id="prevBtn" class="ctrl">Anterior</button>
+      <button id="nextBtn" class="ctrl">Siguiente</button>
+    </div>
+  </main>
+
+  <section class="ai-prompts" aria-label="Prompts IA para imágenes" id="promptsPanel">
+    <details>
+      <summary>Prompts IA para imágenes (para cada diapositiva)</summary>
+      <ul id="promptsList"></ul>
+    </details>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    // Simple fallback carousel if main script has issues
+    (function(){
+      try {
+        if (window.__fallbackInitialized) return; window.__fallbackInitialized = true;
+        const slides = Array.from(document.querySelectorAll('.slide'));
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+        let idx = 0;
+        function show(i){
+          slides.forEach((s, j)=>{ s.style.display = (j===i) ? 'grid' : 'none'; });
+        }
+        if (slides.length){ slides.forEach(s=>s.style.display='none'); show(0); }
+        if (nextBtn) nextBtn.addEventListener('click', ()=>{ if (slides.length){ idx=(idx+1)%slides.length; show(idx); } });
+        if (prevBtn) prevBtn.addEventListener('click', ()=>{ if (slides.length){ idx=(idx-1+slides.length)%slides.length; show(idx); } });
+        window.addEventListener('keydown', (e)=>{ if (e.key==='ArrowRight') { if (slides.length){ idx=(idx+1)%slides.length; show(idx); } } else if (e.key==='ArrowLeft') { if (slides.length){ idx=(idx-1+slides.length)%slides.length; show(idx); } } });
+      } catch(e){ console.error('Fallback init error', e); }
+    })();
+  </script>
+</body>
+</html>
